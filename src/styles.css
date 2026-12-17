@@ -239,4 +239,29 @@
   .logo-marquee__group[aria-hidden="true"] {
     display: none;
   }
+  /* Vertically center the visible SMI logo */
+.logo-marquee {
+  display: flex;
+  align-items: center;
+}
+
+.logo-marquee__track,
+.logo-marquee__group {
+  align-items: center;
+}
+
+.logo-marquee__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-marquee__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: translateY(-6px);
+}
 }
