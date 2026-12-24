@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import packagingImg from "@/assets/manufacturing.jpg";
 import { Package, Ship, Truck, Container, ShieldCheck, Boxes, Globe2, Headphones } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
@@ -41,6 +42,7 @@ function ExportPackaging() {
         crumb="Export & Packaging"
         title="Export-Ready Supply, Packed for the World"
         subtitle="From 25 kg bags to container-loaded bulk consignments, our packaging and logistics are built for safe, on-time delivery in India and across international markets."
+        backgroundImage={packagingImg}
       />
 
       <section className="bg-background py-20 md:py-28">
