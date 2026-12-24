@@ -58,7 +58,6 @@ function About() {
   crumb="About"
   title="Built in Rajasthan. Driven by Mineral Expertise."
   subtitle={`From our roots in Alwar to our mineral-processing capabilities across Rajasthan, Sandeep Mineral Industries delivers mineral solutions for industrial applications. Founded in ${COMPANY.founded}, the business grew from a family-run proprietorship.`}
-  backgroundImage={aboutImg}
 />
 
       {/* OVERVIEW */}

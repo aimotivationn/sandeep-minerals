@@ -1,4 +1,5 @@
 import { createFileRoute, Link, useLocation } from "@tanstack/react-router";
+import productsHeroImg from "@/assets/product-calcium.jpg";
 import { useState, useEffect } from "react";
 import { ArrowRight, Search, Download, CheckCircle2 } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
@@ -58,7 +59,9 @@ function Products() {
 
   return (
     <>
-      <section className="bg-background py-20 md:py-28">
+      
+      <PageHero eyebrow="Our Products" crumb="Products" title="Industrial Mineral Products" subtitle="Explore mineral products and grades for a range of industrial applications." backgroundImage={productsHeroImg} />
+<section className="bg-background py-20 md:py-28">
         <div className="container-px">
           {/* 🔍 SEARCH */}
           <div className="mx-auto mb-12 max-w-md">

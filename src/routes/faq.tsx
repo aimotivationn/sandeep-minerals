@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import faqImg from "@/assets/product-namo-carbshine.jpg";
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
@@ -62,6 +63,7 @@ function FAQ() {
         crumb="FAQ"
         title="Frequently Asked Questions"
         subtitle="Everything you need to know about our products, supply and capabilities. Can't find an answer? Get in touch."
+        backgroundImage={faqImg}
       />
 
       <section className="bg-background py-20 md:py-28">

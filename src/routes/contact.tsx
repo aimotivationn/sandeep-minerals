@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import heroImg from "@/assets/hero-quarry.jpg";
 import { useState, type FormEvent } from "react";
 import { Phone, Mail, MapPin, Send } from "lucide-react";
 import { toast } from "sonner";
@@ -46,6 +47,7 @@ function Contact() {
         crumb="Contact"
         title="Let's Discuss Your Mineral Requirements"
         subtitle="Reach out for product details, samples, quotes or bulk supply. Our team is ready to support your application."
+        backgroundImage={heroImg}
       />
 
       <section className="bg-background py-20 md:py-28">

@@ -49,6 +49,7 @@ function Manufacturing() {
         crumb="Manufacturing"
         title="Mineral Processing Across Rajasthan"
         subtitle="Sandeep Mineral Industries operates mineral processing and manufacturing locations in Rajasthan, including Rajgarh, Makrana and Abu Road / Khara."
+        backgroundImage={manufacturingImg}
       />
 
       {/* UNITS + INTERACTIVE MAP */}

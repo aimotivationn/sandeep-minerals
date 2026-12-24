@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import goalImg from "@/assets/hero-quarry.jpg";
 import { Target, CheckCircle2 } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
@@ -33,6 +34,7 @@ function OurGoal() {
         crumb="Our Goal"
         title="Committed to Manufacturing Excellence"
         subtitle="Sandeep Mineral Industries is committed to becoming the leading manufacturer of micronised minerals by delivering consistent quality, reliable supply and continuous innovation."
+        backgroundImage={goalImg}
       />
 
       <section className="bg-background py-20 md:py-28">

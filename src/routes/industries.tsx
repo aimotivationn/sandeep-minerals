@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import industriesImg from "@/assets/manufacturing.jpg";
 import { motion } from "framer-motion";
 import {
   Brush,
@@ -47,6 +48,7 @@ function Industries() {
         crumb="Industries"
         title="Powering Performance Across Eleven Industries"
         subtitle="From premium coatings to PVC pipes and pharmaceutical processing, our micronised minerals are trusted inputs in critical manufacturing processes in India and abroad."
+        backgroundImage={industriesImg}
       />
 
       <section className="bg-background py-20 md:py-28">
