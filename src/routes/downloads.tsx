@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import downloadsImg from "@/assets/product-calcium.jpg";
 import { FileText, FileSpreadsheet, BookOpen, ShieldAlert, Award, Download } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
@@ -34,6 +35,7 @@ function Downloads() {
         crumb="Downloads"
         title="Technical Documentation on Request"
         subtitle="Request the documents your procurement, formulation and compliance teams need — issued directly by our technical desk."
+        backgroundImage={downloadsImg}
       />
 
       <section className="bg-background py-20 md:py-28">
