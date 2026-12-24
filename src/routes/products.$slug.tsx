@@ -136,6 +136,7 @@ function ProductDetail() {
         crumb={product.name}
         title={product.name}
         subtitle={product.short}
+        backgroundImage={product.image}
       />
 
       {/* OVERVIEW */}
