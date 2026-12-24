@@ -19,6 +19,7 @@ import { CTABand } from "@/components/CTABand";
 import { IsoBadge } from "@/components/IsoBadge";
 import { ProcessFlow } from "@/components/ProcessFlow";
 import { labTests } from "@/lib/site-data";
+import qualityImg from "@/assets/manufacturing.jpg";
 
 export const Route = createFileRoute("/quality")({
   head: () => ({
@@ -62,6 +63,7 @@ function Quality() {
         crumb="Quality"
         title="Quality Checks for Consistent Production"
         subtitle="Every production batch is subject to quality checks designed to maintain consistency and meet customer requirements."
+      backgroundImage={qualityImg}
       />
 
       {/* QUALITY ASSURANCE */}
