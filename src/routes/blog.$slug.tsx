@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, useRouter } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, Clock } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
@@ -38,6 +38,24 @@ export const Route = createFileRoute("/blog/$slug")({
         }),
       }],
     };
+  },
+  errorComponent: ({ reset }) => {
+    const router = useRouter();
+    return (
+      <div className="container-px py-28 text-center">
+        <h1 className="text-2xl">Unable to load this article</h1>
+        <p className="mt-3 text-muted-foreground">Please try again. If the problem continues, return to the insights page.</p>
+        <button
+          onClick={() => {
+            router.invalidate();
+            reset();
+          }}
+          className="mt-6 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-primary-foreground"
+        >
+          Try again
+        </button>
+      </div>
+    );
   },
   notFoundComponent: () => (
     <div className="container-px py-28 text-center">
