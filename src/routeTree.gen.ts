@@ -119,8 +119,6 @@ export interface FileRoutesByFullPath {
   '/application-success': typeof ApplicationSuccessRoute
   '/blog': typeof BlogRoute
   '/blog/$slug': typeof BlogSlugRoute
-  '/blog/$slug': typeof BlogSlugRoute
-  '/blog/$slug': typeof BlogSlugRoute
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/downloads': typeof DownloadsRoute
@@ -139,6 +137,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/application-success': typeof ApplicationSuccessRoute
   '/blog': typeof BlogRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/downloads': typeof DownloadsRoute
@@ -158,6 +157,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/application-success': typeof ApplicationSuccessRoute
   '/blog': typeof BlogRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/downloads': typeof DownloadsRoute
