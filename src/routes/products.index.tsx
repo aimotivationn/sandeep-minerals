@@ -1,5 +1,5 @@
 import { createFileRoute, Link, useLocation } from "@tanstack/react-router";
-import productsHeroImg from "@/assets/product-calcium.jpg";
+import productsHeroImg from "@/assets/product-baryte.jpg";
 import { useState, useEffect } from "react";
 import { ArrowRight, Search, Download, CheckCircle2 } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
