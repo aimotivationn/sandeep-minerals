@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ApplicationSuccessRouteImport } from './routes/application-success'
 import { Route as BlogRouteImport } from './routes/blog'
+import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as CareersRouteImport } from './routes/careers'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DownloadsRouteImport } from './routes/downloads'
@@ -44,6 +45,11 @@ const ApplicationSuccessRoute = ApplicationSuccessRouteImport.update({
 const BlogRoute = BlogRouteImport.update({
   id: '/blog',
   path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CareersRoute = CareersRouteImport.update({
@@ -112,6 +118,9 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/application-success': typeof ApplicationSuccessRoute
   '/blog': typeof BlogRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/careers': typeof CareersRoute
   '/contact': typeof ContactRoute
   '/downloads': typeof DownloadsRoute
@@ -169,6 +178,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/application-success'
     | '/blog'
+    | '/blog/$slug'
     | '/careers'
     | '/contact'
     | '/downloads'
@@ -224,6 +234,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ApplicationSuccessRoute: typeof ApplicationSuccessRoute
   BlogRoute: typeof BlogRoute
+  BlogSlugRoute: typeof BlogSlugRoute
   CareersRoute: typeof CareersRoute
   ContactRoute: typeof ContactRoute
   DownloadsRoute: typeof DownloadsRoute
@@ -266,6 +277,13 @@ declare module '@tanstack/react-router' {
       path: '/blog'
       fullPath: '/blog'
       preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/careers': {
@@ -360,6 +378,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ApplicationSuccessRoute: ApplicationSuccessRoute,
   BlogRoute: BlogRoute,
+  BlogSlugRoute: BlogSlugRoute,
   CareersRoute: CareersRoute,
   ContactRoute: ContactRoute,
   DownloadsRoute: DownloadsRoute,
