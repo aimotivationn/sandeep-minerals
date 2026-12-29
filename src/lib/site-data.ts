@@ -96,17 +96,16 @@ export const products: Product[] = [
   {
     slug: "namo-carbshine",
     name: "Namo Carbshine",
-    short: "A high-performance mineral filler designed to replace titanium dioxide by 20–25%.",
+    short: "Designed to replace titanium dioxide by 20–25%.",
     image: namoImg,
     description:
-      "Our flagship mineral-based filler — 1 micron D50, above 98% whiteness — engineered to partially replace titanium dioxide while supporting opacity and surface finish.",
+      "Our flagship calcium carbonate-based mineral filler — 1 micron D50, above 98% whiteness — engineered to partially replace titanium dioxide while raising opacity and surface finish.",
     overview: [
-      "NAMO CARBSHINE is SMI's flagship calcium carbonate-based mineral filler, processed on German technology lines to a 1 micron D50 with above 98% whiteness.",
+      "NAMO CARBSHINE is SMI's flagship calcium carbonate-based mineral filler, micronised on German technology lines to a 1 micron D50 with above 98% whiteness.",
       "Client material describes partial titanium dioxide replacement at 20–25%. Confirmed characteristics include a smooth, consistent surface and high strength as a filler.",
     ],
-    grades: ["Specialty Mineral Filler"],
     applications: ["Paints", "Plastics", "Rubber", "Adhesives", "Paper", "Pharmaceuticals"],
-    benefits: ["High strength filler", "Low porosity", "Excellent dimensional stability", "Low thermal conductivity", "Smooth, consistent surface", "Heavy metals within permissible limits", "Non-refractory", "Fine particle consistency", "Partial TiO₂ replacement (20–25%)"],
+    benefits: ["High strength filler", "Low porosity", "Excellent dimensional stability", "Low thermal conductivity", "Smooth, consistent surface", "Heavy metals within permissible limits", "Non-refractory", "Ultrafine powder", "Partial TiO₂ replacement (20–25%)"],
     industries: ["Paints", "Plastics", "Rubber", "Adhesives", "Paper", "Pharmaceuticals"],
     packaging: ["25 kg bags", "50 kg bags", "500 kg jumbo bags"],
     specs: [
