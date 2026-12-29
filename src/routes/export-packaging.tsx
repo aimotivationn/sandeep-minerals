@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import packagingImg from "@/assets/manufacturing.jpg";
+import packagingImg from "@/assets/product-imported.jpg";
 import { Package, Ship, Truck, Container, ShieldCheck, Boxes, Globe2, Headphones } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
