@@ -132,7 +132,7 @@ function ProductDetail() {
   return (
     <>
       <PageHero
-        eyebrow={isNamo ? "Ultra Fine Calcium Carbonate" : "Product"}
+        eyebrow={isNamo ? "Advanced Mineral Filler" : "Product"}
         crumb={product.name}
         title={product.name}
         subtitle={product.short}
