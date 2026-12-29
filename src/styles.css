@@ -230,8 +230,6 @@
     padding-inline-end: 1.75rem;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  
 /* Vertically center the visible SMI logo */
 .logo-marquee {
   display: flex;
