@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import industriesImg from "@/assets/manufacturing.jpg";
+import industriesImg from "@/assets/hero-quarry2.jpg";
 import { motion } from "framer-motion";
 import {
   Brush,

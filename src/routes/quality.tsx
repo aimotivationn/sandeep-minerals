@@ -19,7 +19,7 @@ import { CTABand } from "@/components/CTABand";
 import { IsoBadge } from "@/components/IsoBadge";
 import { ProcessFlow } from "@/components/ProcessFlow";
 import { labTests } from "@/lib/site-data";
-import qualityImg from "@/assets/manufacturing.jpg";
+import qualityImg from "@/assets/product-white-pigment.jpg";
 
 export const Route = createFileRoute("/quality")({
   head: () => ({
